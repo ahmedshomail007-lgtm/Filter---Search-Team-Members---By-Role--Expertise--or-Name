@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Directory | Internship Project</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Meet Our Experts</h1>
+        <p>Explore our team of professionals by name, expertise, or role.</p>
+    </header>
+
+    <div class="controls">
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search by name, skill (e.g. React), or role...">
+        </div>
+        
+        <div class="filter-group" id="filterButtons">
+            <button class="filter-btn active" data-role="all">All Members</button>
+            <button class="filter-btn" data-role="Developer">Developers</button>
+            <button class="filter-btn" data-role="Designer">Designers</button>
+            <button class="filter-btn" data-role="Manager">Managers</button>
+        </div>
+    </div>
+
+    <div id="teamGrid" class="team-grid">
+        </div>
+
+    <div id="noResults" class="hidden">
+        <div class="no-results-content">
+            <h3>No team members found</h3>
+            <p>Try adjusting your search or category filters.</p>
+            <button onclick="resetFilters()" class="reset-btn">Reset All Filters</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
